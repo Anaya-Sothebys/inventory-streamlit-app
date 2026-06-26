@@ -1,0 +1,14 @@
+definition_version: 2
+entities:
+  inventory_final_app:
+    type: streamlit
+    identifier:
+      name: INVENTORY_FINAL_APP
+      database: SBX
+      schema: SNOWFLAKE_DATA_ANALYST
+    query_warehouse: COMPUTE_WH
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
